@@ -219,7 +219,13 @@
             g.demoComplete = true
             return
         }
-        g.pendingChoices = makeChoices(g)
+        const choices = makeChoices(g)
+        if (choices.length === 0) {
+            g.score += 250
+            g.milestone = 'BUILD COMPLETE: +250 OVERCHARGE'
+            return
+        }
+        g.pendingChoices = choices
     }
 
     function burst(g, x, y) {
