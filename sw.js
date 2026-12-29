@@ -1,5 +1,5 @@
-const CACHE = 'ringbloom-demo-v1'
-const FILES = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png']
+const CACHE = 'ringbloom-demo-v2'
+const FILES = ['./index.html', './manifest.webmanifest', './privacy.html', './icon-192.png', './icon-512.png']
 self.addEventListener('install', event => {
     event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()))
 })
